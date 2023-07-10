@@ -1,5 +1,5 @@
 # Diagram
-![image](https://github.com/MichaelLuuTrong/urimg/assets/117414348/87b62c3f-16f7-45d1-a9de-62e6136d30d4)
+![image](https://github.com/MichaelLuuTrong/urimg/assets/117414348/4845bc09-243b-488e-82e6-77ef1b6181d3)
 
 
 # Schema
@@ -53,13 +53,12 @@
 * `user_id` references `users` table
 * `post_id` references `posts` table
 
-## `votes`
+## `likes`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id   | integer   | not null, foreign key    |
 | post_id   | integer   | not null, foreign key    |    |
-| up_or_down| boolean| not null |
 * `user_id` references `users` table
 * `post_id` references `posts` table
 
