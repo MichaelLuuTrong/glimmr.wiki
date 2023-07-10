@@ -5,8 +5,22 @@
 # Schema
 
 ## `users`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| username    | string    | not null, unique          |
+| email       | string    | not null, unique          |
+| hashed_password       | varchar    | not null, indexed, unique |
 
 ## `posts`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| poster_id   | integer   | not null, foreign key    |
+| title    | string    | not null       |
+| created_at    | timestamp    | not null |
+| updated_at    | timestamp    | not null |
+* `poster_id` references `users` table
 
 ## `images`
 
