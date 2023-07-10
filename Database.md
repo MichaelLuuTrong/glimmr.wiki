@@ -23,5 +23,12 @@
 * `poster_id` references `users` table
 
 ## `images`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| post_id   | integer   | not null, foreign key    |
+| image   | image    | not null       |
+| caption    | varchar   |  |
+* `post_id` references `posts` table
 
 ## `comments`
