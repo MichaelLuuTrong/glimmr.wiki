@@ -17,7 +17,7 @@ Urimg is a website for users to share image-based posts which may or may not hav
 * Logged in users can edit and delete comments they wrote
 * All users can see all comments
 
-#Additional Features
+# Additional Features
 
 ## Favorites
 * Logged in users can favorite and unfavorite posts
