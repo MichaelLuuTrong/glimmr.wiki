@@ -8,8 +8,8 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| username    | string    | not null, unique          |
-| email       | string    | not null, unique          |
+| username    | varchar    | not null, unique          |
+| email       | varchar    | not null, unique          |
 | hashed_password       | varchar    | not null, indexed, unique |
 
 ## `posts`
@@ -17,7 +17,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | poster_id   | integer   | not null, foreign key    |
-| title    | string    | not null       |
+| title    | varchar   | not null       |
 | created_at    | timestamp    | not null |
 | updated_at    | timestamp    | not null |
 * `poster_id` references `users` table
