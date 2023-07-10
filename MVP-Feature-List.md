@@ -25,8 +25,8 @@ Urimg is a website for users to share image-based posts which may or may not hav
 * Other users cannot see what posts a user has favorited
 
 ## Likes
-* Logged in users can like, dislike, unlike, and undislike posts
-* Other users cannot see what an individual user has liked/disliked, but they post's total score
+* Logged in users can like and unlike posts
+* Other users cannot see what an individual user has liked, but they can seepost's total score
 
 ## AWS
 * Logged in users can submit images with appropriate file extensions for their posts
