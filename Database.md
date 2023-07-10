@@ -4,4 +4,10 @@
 
 # Schema
 
-## users
+## `users`
+
+## `posts`
+
+## `images`
+
+## `comments`
