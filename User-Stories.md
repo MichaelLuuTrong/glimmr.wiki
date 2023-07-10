@@ -6,6 +6,22 @@
 
 # Posts
 ## Create Post
-## Viewing Posts
-## Updating Posts
-## Deleting Posts
+## View Posts
+## Update Posts
+## Delete Posts
+
+# Comments
+## Create Comment
+## View Comments
+## Update Comment
+## Delete Comment
+
+# Favorites
+## Favorite a Post
+## View Favorites
+## Remove Favorite
+
+# Likes
+## Like a Post
+## View Rating of Post
+## Remove a Like from a Post
