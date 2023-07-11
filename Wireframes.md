@@ -24,6 +24,8 @@
 ![photo page 1](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/f43feb13-322f-4034-92d5-48356bd41dfd)
 ## Comments Visible Upon Scrolling
 ![photo page 2](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/6ba1087d-5e3e-4326-976b-a878d9b0733c)
+![photo page 3](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/05c34681-4f0c-448a-847a-ea0b6a18c006)
+![photo page 4](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/a1f6f9b2-a1d6-44ac-9558-62a6543b139f)
 
 # User Page - Photostream
 
