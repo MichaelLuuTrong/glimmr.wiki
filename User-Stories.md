@@ -22,7 +22,10 @@
 
 # Posts
 ## Create Post
-
+* As a logged-in user, I want to be able to make a new post by pressing the upload button near the top left of the page
+* When I'm on the `/upload` page,
+  * I want to give my post a title
+  * I want to be able to add an image and then optionally add a description to it
 ## View Posts
 
 ## Update Posts
