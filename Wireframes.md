@@ -1,14 +1,15 @@
-# Main/Home Page
+# Landing Page for Non-Logged In Users
 
-# Sign Up Page
+# Landing Page for Logged In Users
 
-# Login Page
+# Explore Page
 
-# Post Page
+# Individual Photo Page
 
-# Upload, Edit, and Delete Page
+# User Page
 
-# A User's Posts Page
+## Photostream (Default)
 
-# A User's Favorites Page
+## Albums
 
+## Favorites
