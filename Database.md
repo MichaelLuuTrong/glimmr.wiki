@@ -34,12 +34,12 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id   | integer   | not null, foreign key    |
-| post_id   | integer   | not null, foreign key    |
-| comment   | varchar    | not null       |
+| photo_id   | integer   | not null, foreign key    |
+| text   | varchar    | not null       |
 | created_at| timestamp | not null |
 | updated_at| timestamp | not null |
 * `user_id` references `users` table
-* `post_id` references `posts` table
+* `photo_id` references `photos` table
 
 ## `favorites`
 | column name | data type | details                   |
@@ -49,14 +49,13 @@
 | post_id   | integer   | not null, foreign key    |    |
 | created_at| timestamp | not null |
 * `user_id` references `users` table
-* `post_id` references `posts` table
+* `photo_id` references `photos` table
 
-## `likes`
+## `albums`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id   | integer   | not null, foreign key    |
-| post_id   | integer   | not null, foreign key    |    |
+| title | integer | not null |
 * `user_id` references `users` table
-* `post_id` references `posts` table
 
