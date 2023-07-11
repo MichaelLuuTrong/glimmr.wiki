@@ -2,9 +2,15 @@
 
 # Landing Page for Logged In Users
 
+# Sign-Up Page
+
+# Log-in Page
+
 # Explore Page
 
-# Individual Photo Page
+# Upload Photos Page
+
+# Photo Page
 
 # User Page - Photostream
 
