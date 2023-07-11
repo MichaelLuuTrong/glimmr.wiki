@@ -15,8 +15,8 @@
 ## On Hover
 ![explore page 2 - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/1155b5db-a689-41a5-abd2-d9b658fb3c9f)
 
-
 # Upload Photos Page
+![photo upload page - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/08816060-b96d-498a-b75e-5c74821ae847)
 
 # Photo Page
 
