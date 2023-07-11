@@ -27,8 +27,12 @@
 ![photo page 3](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/05c34681-4f0c-448a-847a-ea0b6a18c006)
 ![photo page 4](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/a1f6f9b2-a1d6-44ac-9558-62a6543b139f)
 
+# User Page - Header
+![user page header](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/827a0114-9480-46c7-8cb7-ded72df0dc48)
+![Edit Info and Cover Photo](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/300792f0-b60b-411c-bbea-4ee408487c79)
+
 # User Page - Photostream
-![user page photostream](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/966cccb5-2ebe-4dd1-ba7d-20391da76c04)
+![user page photostream](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/6028a2dd-38a1-4604-9f5b-b7423c4a21d7)
 
 # User Page - About
 
