@@ -47,14 +47,6 @@
 ## Delete Comment
 * As a logged-in user, I want to be able to delete a comment on a `/photos/:photoId` page for comments that I wrote
 
-# Favorites
-## Favorite a Photo
-* As a logged-in user, I want to be able to favorite a photo on a `/photos/:photoId` page
-## View Favorites
-* I want to be able to see all of the photo a user favorited on that user's `/photos/:userId/favorites` page (including my own)
-## Remove Favorite
-* As a logged-in user, I want to be able to remove a favorite from a photo on the `/photos/:photoId` and my `/photos/:userId/favorites` pages
-
 # Albums
 ## Create Album
 * As a logged-in user, I want to be able to create an album on my `/photos/:userId/albums` page
@@ -63,3 +55,13 @@
 * I want to be able to view all of the photos in an album at on its `/photos/:userId/albums/:albumsId` page
 ## Delete Album
 * As a logged-in user, I want to be able to delete an album on my `/photos/:userId/albums` page
+
+# Favorites
+## Favorite a Photo
+* As a logged-in user, I want to be able to favorite a photo on a `/photos/:photoId` page
+## View Favorites
+* I want to be able to see all of the photo a user favorited on that user's `/photos/:userId/favorites` page (including my own)
+## Remove Favorite
+* As a logged-in user, I want to be able to remove a favorite from a photo on the `/photos/:photoId` and my `/photos/:userId/favorites` pages
+
+
