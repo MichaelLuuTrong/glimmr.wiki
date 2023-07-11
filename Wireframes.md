@@ -1,12 +1,12 @@
-# `/`
+# Homepage
 
-# `/register`
+# Sign Up Page
 
-# `/login`
+# Login Page
 
-# `/upload`
+# Upload, Edit, and Delete Page
 
-# `/user/:userId/posts`
+# A User's Posts Page
 
-# `/user/:userId/favorites`
+# A User's Favorites Page
 
