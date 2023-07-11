@@ -41,6 +41,7 @@ A user on their own Photostream page will have options to edit and delete images
 ![user page album - mine](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/d41b5244-3124-4e17-85d4-ce19163db15f)
 
 # Album Page
+![album page](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/40675ad2-47e6-4bc7-b83e-f184a8691db4)
 
 # User Page - Favorites
 ![user page favorites](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/08b50173-f283-47b3-9f9c-cc46ed351b2a)
