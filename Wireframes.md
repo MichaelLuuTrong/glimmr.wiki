@@ -28,6 +28,7 @@
 ![photo page 4](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/a1f6f9b2-a1d6-44ac-9558-62a6543b139f)
 
 # User Page - Photostream
+![user page photostream](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/966cccb5-2ebe-4dd1-ba7d-20391da76c04)
 
 # User Page - About
 
