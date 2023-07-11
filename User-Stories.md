@@ -50,13 +50,14 @@
 * As a logged-in user, I want to be able to edit a comment on the `/posts/:id` page for comments that I wrote
 ## Delete Comment
 * As a logged-in user, I want to be able to delete a comment on the `/posts/:id` page for comments that I wrote
+
 # Favorites
 ## Favorite a Post
 * As a logged-in user, I want to be able to favorite a post on both the `/` and `/posts/:id` pages
 ## View Favorites
-* As a logged-in user, I want to be able to see all of the posts that I favorited on the `/user/:id/favorites` page
+* I want to be able to see all of the posts a user favorited on that user's `/user/:id/favorites` page
 ## Remove Favorite
-* As a logged-in user, I want to be able to remove a favorite from a post on the `/`, `/posts/:id`, and `/user/:id/favorites` pages
+* As a logged-in user, I want to be able to remove a favorite from a post on the `/`, `/posts/:id`, and my `/user/:id/favorites` pages
 
 # Likes
 ## Like a Post
