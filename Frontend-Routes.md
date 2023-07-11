@@ -1,24 +1,24 @@
-# Landing Page for Non-Logged In Users
+## Landing Page for Non-Logged In Users
 `/`
 
-# Landing Page for Logged In Users
+## Landing Page for Logged In Users
 
-# Sign-Up Page
+## Sign-Up Page
 
-# Log-in Page
+## Log-in Page
 
-# Explore Page
+## Explore Page
 
-# Upload Photos Page
+## Upload Photos Page
 
-# Photo Page
+## Photo Page
 
-# User Page - Photostream
+## User Page - Photostream
 
-# User Page - About
+## User Page - About
 
-# User Page - Albums
+## User Page - Albums
 
-# Album Page
+## Album Page
 
-# User Page - Favorites
+## User Page - Favorites
