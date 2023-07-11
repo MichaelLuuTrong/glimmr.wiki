@@ -12,6 +12,7 @@
 
 # Explore Page
 ![explore page - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/1ecceaf0-53ad-4942-beb2-3b7b8c056dd5)
+![explore page 2 - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/1155b5db-a689-41a5-abd2-d9b658fb3c9f)
 
 # Upload Photos Page
 
