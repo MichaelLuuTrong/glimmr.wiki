@@ -29,5 +29,8 @@ Urimg is a website for users to share image-based posts which may or may not hav
 * Logged in users can favorite and unfavorite photos
 * Logged in users can see the photos they have favorited
 
+## Profile Pages
+*Users can see each other's bios
+
 ## AWS
 * Logged in users can submit images with appropriate file extensions for their posts
