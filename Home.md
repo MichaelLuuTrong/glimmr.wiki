@@ -1,3 +1,3 @@
-# Urimg
+# Welcome to the Glimmr Wiki!
 
-# Index
+## Navigation
