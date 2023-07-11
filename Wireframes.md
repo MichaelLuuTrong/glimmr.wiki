@@ -1,8 +1,10 @@
-# Homepage
+# Main/Home Page
 
 # Sign Up Page
 
 # Login Page
+
+# Post Page
 
 # Upload, Edit, and Delete Page
 
