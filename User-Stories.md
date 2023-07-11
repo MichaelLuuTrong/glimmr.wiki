@@ -24,18 +24,18 @@
 ## Post Photos
 * As a logged-in user, I want to be able to post a new photo by pressing the upload button at the top right of any page
 * When I'm on the `photos/upload` page,
-  * I want to give my post a title
+  * I want to give my photo a title
   * I want to upload an image and then optionally add a description to it
 ## View Photos
-* I want to be able to view all posts on `/explore`
+* I want to be able to view all photos on `/explore`
   * On this page, I want to be able to hover over a photo and see its title, photographer, number of favorites, number of comments, and be given the option to add it to an album
-* I want to be able to click on a specific post and be taken to its individual photo page: `/photos/:photoId`
+* I want to be able to click on a specific photo and be taken to its individual photo page: `/photos/:photoId`
   * There, I want to see the previously mentioned information, as well as the description, comments, and albums the photo is in
 * I want to be able to view all the photos uploaded by a user on the `/photos/:userId/` page
 ## Update Photos
-* As a logged-in user, I want to be able to edit photos I uploaded by clicking an Edit button associated with the post on the `/photos/:userId` page that corresponds to my user ID
-## Delete Posts
-* As a logged-in user, I want to be able to delete photos I uploaded by clicking a Delete button associated with the post the `/photos/:userId` that corresponds to my user ID
+* As a logged-in user, I want to be able to edit photos I uploaded by clicking an Edit button associated with the photo on the `/photos/:userId` page that corresponds to my user ID
+## Delete Photos
+* As a logged-in user, I want to be able to delete photos I uploaded by clicking a Delete button associated with the photo the `/photos/:userId` that corresponds to my user ID
 
 # Comments
 ## Create Comment
@@ -48,10 +48,18 @@
 * As a logged-in user, I want to be able to delete a comment on a `/photos/:photoId` page for comments that I wrote
 
 # Favorites
-## Favorite a Post
-* As a logged-in user, I want to be able to favorite a post on a `/photos/:photoId` page
+## Favorite a Photo
+* As a logged-in user, I want to be able to favorite a photo on a `/photos/:photoId` page
 ## View Favorites
-* I want to be able to see all of the posts a user favorited on that user's `/photos/:userId/favorites` page (including my own)
+* I want to be able to see all of the photo a user favorited on that user's `/photos/:userId/favorites` page (including my own)
 ## Remove Favorite
 * As a logged-in user, I want to be able to remove a favorite from a photo on the `/photos/:photoId` and my `/photos/:userId/favorites` pages
 
+# Albums
+## Create Album
+* As a logged-in user, I want to be able to create an album on my `/photos/:userId/albums` page
+## View Albums
+* I want to be able to see a user's albums on their `/photos/:userId/albums` page
+* I want to be able to view all of the photos in an album at on its `/photos/:userId/albums/:albumsId` page
+## Delete Album
+* As a logged-in user, I want to be able to delete an album on my `/photos/:userId/albums` page
