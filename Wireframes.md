@@ -6,6 +6,7 @@
 
 # `/upload`
 
+# `/user/:userId/posts`
+
 # `/user/:userId/favorites`
 
-# `/user/:userId/posts`
