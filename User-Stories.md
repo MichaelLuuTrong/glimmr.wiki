@@ -49,9 +49,9 @@
 
 # Favorites
 ## Favorite a Post
-* As a logged-in user, I want to be able to favorite a post on both the `/` and `/posts/:id` pages
+* As a logged-in user, I want to be able to favorite a post on a `/photos/:photoId` page
 ## View Favorites
-* I want to be able to see all of the posts a user favorited on that user's `/user/:id/favorites` page
+* I want to be able to see all of the posts a user favorited on that user's `/photos/:userId/favorites` page (including my own)
 ## Remove Favorite
-* As a logged-in user, I want to be able to remove a favorite from a post on the `/`, `/posts/:id`, and my `/user/:id/favorites` pages
+* As a logged-in user, I want to be able to remove a favorite from a photo on the `/photos/:photoId` and my `/photos/:userId/favorites` pages
 
