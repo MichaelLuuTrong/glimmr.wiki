@@ -21,8 +21,7 @@ Urimg is a website for users to share image-based posts which may or may not hav
 
 ## Favorites
 * Logged in users can favorite and unfavorite posts
-* Logged in users can see the posts they favorited on a separate page
-* Other users cannot see what posts a user has favorited
+* Users can see what posts a user has favorited
 
 ## Likes
 * Logged in users can like and unlike posts
