@@ -33,6 +33,8 @@
 
 # User Page - Photostream
 ![user page photostream](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/6028a2dd-38a1-4604-9f5b-b7423c4a21d7)
+## Current User's Photostream
+A user on their own Photostream page will have options to edit and delete images from their account shown on hover
 
 # User Page - Albums
 ![user page album](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/4dadb035-8dc9-4892-9678-49e607e5f2f7)
