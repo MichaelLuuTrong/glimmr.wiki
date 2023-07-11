@@ -6,7 +6,7 @@
 
 # Individual Photo Page
 
-# User Page - Photostream (Default)
+# User Page - Photostream
 
 # User Page - About
 
