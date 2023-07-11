@@ -13,7 +13,7 @@
 | hashed_password | varchar | not null, unique |
 | first_name | varchar | not null |
 | last_name | varchar | not null |
-| profile_photo | image | not null |
+| profile_photo | image | not null  |
 | cover_photo | image | not null |
 
 ## `photos`
@@ -22,7 +22,7 @@
 | id          | integer   | not null, primary key     |
 | user_id   | integer   | not null, foreign key    |
 | image   | image    | not null       |
-| title   | varchar   | not null  |
+| title   | varchar   | not null |
 | description | varchar | not null |
 | taken_at | timestamp | not null |
 | created_at | timestamp | not null
