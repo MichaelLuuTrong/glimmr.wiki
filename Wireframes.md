@@ -12,4 +12,6 @@
 
 # User Page - Albums
 
+# Album Page
+
 # User Page - Favorites
