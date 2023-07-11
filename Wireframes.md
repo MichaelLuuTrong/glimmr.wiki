@@ -11,8 +11,10 @@
 ![flickr login - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/b44ae434-c284-49d3-982e-cefa5440c406)
 
 # Explore Page
-![explore page - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/1ecceaf0-53ad-4942-beb2-3b7b8c056dd5)
+![explore page - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/5e402a77-57a1-48a2-95f1-89808c1129f1)
+## On Hover
 ![explore page 2 - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/1155b5db-a689-41a5-abd2-d9b658fb3c9f)
+
 
 # Upload Photos Page
 
