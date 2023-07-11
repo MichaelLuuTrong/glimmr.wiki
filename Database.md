@@ -16,24 +16,18 @@
 | profile_photo | image | not null |
 | cover_photo | image | not null |
 
-## `posts`
+## `photos`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| poster_id   | integer   | not null, foreign key    |
-| title    | varchar   | not null       |
-| created_at    | timestamp    | not null |
-| updated_at    | timestamp    | not null |
-* `poster_id` references `users` table
-
-## `images`
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| post_id   | integer   | not null, foreign key    |
+| user_id   | integer   | not null, foreign key    |
 | image   | image    | not null       |
-| caption    | varchar   |  |
-* `post_id` references `posts` table
+| title   | varchar   | not null  |
+| description | varchar | not null |
+| taken_at | timestamp | not null |
+| created_at | timestamp | not null
+
+* `user_id` references `users` table
 
 ## `comments`
 | column name | data type | details                   |
