@@ -13,7 +13,7 @@
 
 ## Demo User
 * As a non-logged-in user, if I don't have an account and don't want to make one, I would like to be able to use a demo login to see features
-* There should be a demo login button on both the `/signup` and `/login` pages
+* There should be a demo login button on both the `/register` and `/login` pages
   * If I click this button, I will be logged in as a demo user and I will be able to access all of the site's features
 
 ## Log Out
