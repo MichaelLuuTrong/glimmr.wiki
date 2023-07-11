@@ -1,6 +1,6 @@
 Urimg is a website for users to share image-based posts which may or may not have captions/descriptions. Users can see  interact with each other by liking and commenting on posts.
 
-# Main Features
+# Features
 
 ## Accounts
 * Users can sign up, log in, and log out
@@ -18,7 +18,8 @@ Urimg is a website for users to share image-based posts which may or may not hav
 * Logged in users can edit and delete their comments 
 
 ## Albums
-* Users can view albums other users have created (on that user's profile page)
+* Users can view albums users have created (on that user's profile page)
+* Logged in users can create and delete albums
 * Logged in users can view photos from any of their albums
 * Logged in users can add photos to any of their albums
 * Logged in users can remove photos from any of their albums
