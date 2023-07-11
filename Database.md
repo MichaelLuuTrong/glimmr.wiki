@@ -8,7 +8,6 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| username    | varchar    | not null, unique          |
 | email       | varchar    | not null, unique          |
 | hashed_password | varchar | not null, unique |
 | first_name | varchar | not null |
