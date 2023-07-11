@@ -59,10 +59,3 @@
 ## Remove Favorite
 * As a logged-in user, I want to be able to remove a favorite from a post on the `/`, `/posts/:id`, and my `/user/:id/favorites` pages
 
-# Likes
-## Like a Post
-* As a logged-in user, I want to be able to like a post on both the `/` and `/posts/:id` pages
-## View Rating of Post
-* I want to be able to see the rating of a post on both the `/` and `/posts/:id` pages
-## Remove a Like from a Post
-* As a logged-in user, I want to be able to remove a like from a post I liked on both the `/` and the `/posts/:id` pages
