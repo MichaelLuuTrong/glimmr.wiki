@@ -59,3 +59,12 @@
 | title | integer | not null |
 * `user_id` references `users` table
 
+## `albums_photos`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| album_id  | integer   | not null, foreign key    |
+| photo_id | integer | not null, foreign key |
+* `album_id` references `albums` table
+* `photo_id` references `photos` table
+
