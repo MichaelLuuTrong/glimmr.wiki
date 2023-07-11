@@ -9,6 +9,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | email       | varchar    | not null, unique          |
+| username | varchar | not null, unique |
 | hashed_password | varchar | not null, unique |
 | first_name | varchar | not null |
 | last_name | varchar | not null |
