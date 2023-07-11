@@ -2,13 +2,13 @@
 ## Sign Up
 * As an non-logged-in user, I want to be able to sign up through a sign-up page
   * On `/sign-up` I would like to enter my email, username, first name, last name, and password into a form
-  * Once successfully submitted, I want to be logged in and sent to `/`, which is different for logged in users.
+  * Once successfully submitted, I want to be logged in and sent to `/`, which is different for logged in users
   * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my valid entries to still be there, aside from my password
 
 ## Log in
 * As a non-logged-in user, I want to be able to log in through a log in page
   * On `/log-in` I would like to enter my email or username and password
-  * Once successfully submitted, I want to be logged in and sent to `/`
+  * Once successfully submitted, I want to be logged in and sent to `/` which is different for logged in users
   * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my username or email to still be there
 
 ## Demo User
@@ -33,9 +33,9 @@
   * There, I want to see the previously mentioned information, as well as the description, comments, and albums the photo is in
 * I want to be able to view all the photos uploaded by a user on the `/photos/:userId/` page
 ## Update Photos
-* As a logged-in user, I want to be able to edit photos I uploaded by clicking an Edit button associated with the post on the `/photos/:userId` page that corresponds to my user ID.
+* As a logged-in user, I want to be able to edit photos I uploaded by clicking an Edit button associated with the post on the `/photos/:userId` page that corresponds to my user ID
 ## Delete Posts
-* As a logged-in user, I want to be able to delete photos I uploaded by clicking a Delete button associated with the post the `/photos/:userId` that corresponds to my user ID.
+* As a logged-in user, I want to be able to delete photos I uploaded by clicking a Delete button associated with the post the `/photos/:userId` that corresponds to my user ID
 
 # Comments
 ## Create Comment
