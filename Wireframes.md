@@ -1,7 +1,7 @@
 # Landing Page for Non-Logged In Users
 
 # Landing Page for Logged In Users
-![flickr mainpage when logged in - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/030d1824-4b53-4461-a3b0-99045f1e6cdd)
+![flickr mainpage when logged in - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/4048ada4-78e2-49a8-928a-517bcc94e390)
 # Sign-Up Page
 
 # Log-in Page
