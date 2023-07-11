@@ -1,7 +1,7 @@
 # Users
 ## Sign Up
 * As an non-logged-in user, I want to be able to sign up through a sign-up page
-  * On `/sign-up` I would like to enter my email, first name, last name, and password into a form
+  * On `/sign-up` I would like to enter my email, first name, last name, username, and password into a form
   * Once successfully submitted, I want to be logged in and sent to `/`, which is different for logged in users
   * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my valid entries to still be there, aside from my password
 
