@@ -1,15 +1,15 @@
 # Users
 ## Sign Up
 * As an non-logged-in user, I want to be able to sign up through a sign-up page
-  * On `/sign-up` I would like to enter my email, username, first name, last name, and password into a form
+  * On `/sign-up` I would like to enter my email, first name, last name, and password into a form
   * Once successfully submitted, I want to be logged in and sent to `/`, which is different for logged in users
   * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my valid entries to still be there, aside from my password
 
 ## Log in
 * As a non-logged-in user, I want to be able to log in through a log in page
-  * On `/log-in` I would like to enter my email or username and password
+  * On `/log-in` I would like to enter my email and password
   * Once successfully submitted, I want to be logged in and sent to `/` which is different for logged in users
-  * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my username or email to still be there
+  * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my email to still be there
 
 ## Demo User
 * As a non-logged-in user, if I don't have an account and don't want to make one, I would like to be able to use a demo login to see features
