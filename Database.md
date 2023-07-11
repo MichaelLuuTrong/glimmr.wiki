@@ -10,7 +10,11 @@
 | id          | integer   | not null, primary key     |
 | username    | varchar    | not null, unique          |
 | email       | varchar    | not null, unique          |
-| hashed_password       | varchar    | not null, indexed, unique |
+| hashed_password | varchar | not null, unique |
+| first_name | varchar | not null |
+| last_name | varchar | not null |
+| profile_photo | image | not null |
+| cover_photo | image | not null |
 
 ## `posts`
 | column name | data type | details                   |
