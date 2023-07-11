@@ -8,6 +8,7 @@
 ![flickr signup - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/69a7eb21-f8fe-4dc2-930b-51865547d531)
 
 # Log-in Page
+![flickr login - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/b44ae434-c284-49d3-982e-cefa5440c406)
 
 # Explore Page
 
