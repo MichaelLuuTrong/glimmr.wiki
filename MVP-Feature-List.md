@@ -5,27 +5,28 @@ Urimg is a website for users to share image-based posts which may or may not hav
 ## Accounts
 * Users can sign up, log in, and log out
 * Users can use log in with a demo account to explore the website and its features
-* Non-logged in users cannot use certain features like posting, commenting, liking, or favoriting
+* Non-logged in users cannot use certain features like posting, commenting, or favoriting
 
-## Posts
-* Logged in users can create a post with images and captions
-* Logged in users can edit and delete their own posts
-* All users can see all posts
+## Photos
+* Logged in users can post photos
+* Users can view photos
+* Logged in users can edit and delete their own photos
 
 ## Comments
-* Logged in users can comment on posts
-* Logged in users can edit and delete comments they wrote
-* All users can see all comments
-
-# Additional Features
+* Logged in users can comment on photos
+* Logged in users can edit and delete their comments 
+* Users can view comments
 
 ## Favorites
-* Logged in users can favorite and unfavorite posts
-* Users can see what posts a user has favorited
+* Logged in users can favorite and unfavorite photos
+* Users can see the photos they have favorited
+* Users can see the photos another user has favorited
 
-## Likes
-* Logged in users can like and unlike posts
-* Other users cannot see what an individual user has liked, but they can see a post's total score
+## Albums
+* Logged in users can add photos to any of their albums
+* Logged in users can remove photos from any of their albums
+* Logged in users can view photos from any of their albums
+* Users can view albums other users have created (on that user's profile page)
 
 ## AWS
 * Logged in users can submit images with appropriate file extensions for their posts
