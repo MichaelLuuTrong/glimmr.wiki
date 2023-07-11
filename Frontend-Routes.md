@@ -1,5 +1,5 @@
 # Landing Page for Non-Logged In Users
-* `/`
+`/`
 
 # Landing Page for Logged In Users
 
