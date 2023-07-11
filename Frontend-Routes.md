@@ -19,9 +19,6 @@
 ## User Page - Photostream
 `/photos/:userId`
 
-## User Page - About
-`/people/:userId`
-
 ## User Page - Albums
 `/photos/:userId/albums`
 
