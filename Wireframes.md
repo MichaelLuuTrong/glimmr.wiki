@@ -17,6 +17,9 @@
 
 # Upload Photos Page
 ![photo upload page - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/08816060-b96d-498a-b75e-5c74821ae847)
+## When a Photograph is Successfully Uploaded
+![photo upload page 2](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/47cbb9d8-6cc6-42bf-9e39-379a66dd3b8e)
+
 
 # Photo Page
 
