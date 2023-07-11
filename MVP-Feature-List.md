@@ -1,4 +1,4 @@
-Urimg is a website for users to share image-based posts which may or may not have captions. Users can see other posts and interact with each other by liking and commenting on their posts.
+Urimg is a website for users to share image-based posts which may or may not have captions/descriptions. Users can see  interact with each other by liking and commenting on posts.
 
 # Main Features
 
