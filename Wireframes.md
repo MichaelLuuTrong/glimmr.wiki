@@ -20,8 +20,8 @@
 ## When Photograph(s) Uploaded
 ![photo upload page 2](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/b349bc61-f340-472f-b632-b3e288902cd1)
 
-
 # Photo Page
+![photo page 1](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/f43feb13-322f-4034-92d5-48356bd41dfd)
 
 # User Page - Photostream
 
