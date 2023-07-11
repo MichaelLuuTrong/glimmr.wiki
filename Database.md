@@ -1,5 +1,5 @@
 # Diagram
-![image](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/29a2c7b6-0f0e-43fe-905a-d7e0a025cbcf)
+![image](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/b8e2663f-298d-4c44-a8b2-e42e0bcdc1cb)
 
 
 # Schema
