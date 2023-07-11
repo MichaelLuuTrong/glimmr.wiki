@@ -5,6 +5,7 @@
 ![flickr mainpage when logged in - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/4048ada4-78e2-49a8-928a-517bcc94e390)
 
 # Sign-Up Page
+![flickr signup - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/69a7eb21-f8fe-4dc2-930b-51865547d531)
 
 # Log-in Page
 
