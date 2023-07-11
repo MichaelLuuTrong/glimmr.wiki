@@ -1,15 +1,15 @@
 # Users
 ## Sign Up
 * As an non-logged-in user, I want to be able to sign up through a sign-up page
-  * On `/register` I would like to enter my email, username, and password into a form
-  * Once successfully submitted, I want to be logged in and sent back to the page that sent me to the sign-up page
+  * On `/sign-up` I would like to enter my email, username, first name, last name, and password into a form
+  * Once successfully submitted, I want to be logged in and sent to `/`, which is different for logged in users.
   * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my valid entries to still be there, aside from my password
 
 ## Log in
-* As a non-logged in user, I want to be able to log in through a log-in page
-  * On `/login` I would like to enter my email or username and password
-  * Once successfully submitted, I want to be logged in and sent back to the page that sent me to the log-in page
-  * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my username to still be there
+* As a non-logged-in user, I want to be able to log in through a log in page
+  * On `/log-in` I would like to enter my email or username and password
+  * Once successfully submitted, I want to be logged in and sent to `/`
+  * If a submission is unsuccessful, I would like to be informed of the validations I did not pass and I would like my username or email to still be there
 
 ## Demo User
 * As a non-logged-in user, if I don't have an account and don't want to make one, I would like to be able to use a demo login to see features
@@ -18,38 +18,34 @@
 
 ## Log Out
 * As a logged-in user, I want to be able to log out by clicking on my profile icon in the top right of any page, then pressing the sign out button
-  * Upon logging out, I want to be redirected back to `/`
+  * Upon logging out, I want to be redirected back to `/`, which will be different now that I am not logged in
 
-# Posts
-## Create Post
-* As a logged-in user, I want to be able to make a new post by pressing the upload button near the top left of any
-* When I'm on the `/upload` page,
+# Photos
+## Post Photos
+* As a logged-in user, I want to be able to post a new photo by pressing the upload button at the top right of any page
+* When I'm on the `photos/upload` page,
   * I want to give my post a title
-  * I want to be able to add an image and then optionally add a description to it
-## View Posts
-* I want to be able to view all posts on `/`
-  * On `/`, I also want to see the rating of the post and the number of comments
-* I want to be able to click on a specific post and see more information about it such as:
-  * The comments themselves
-  * All of the images, if there are multiple in a post
-  * Descriptions/captions 
-* I want to be able to view all the posts by a user on the `/users/:id/posts` page
-## Update Posts
-* As a logged-in user, I want to be able to edit the posts I wrote by clicking an Edit button associated with the post on the `/users/:id/posts` that corresponds to my user ID.
-* As a logged-in user, I want to be able to edit the posts I wrote by clicking an Edit button on the the `/posts/:id` page
+  * I want to upload an image and then optionally add a description to it
+## View Photos
+* I want to be able to view all posts on `/explore`
+  * On this page, I want to be able to hover over a photo and see its title, photographer, number of favorites, number of comments, and be given the option to add it to an album
+* I want to be able to click on a specific post and be taken to its individual photo page: `/photos/:photoId`
+  * There, I want to see the previously mentioned information, as well as the description, comments, and albums the photo is in
+* I want to be able to view all the photos uploaded by a user on the `/photos/:userId/` page
+## Update Photos
+* As a logged-in user, I want to be able to edit photos I uploaded by clicking an Edit button associated with the post on the `/photos/:userId` page that corresponds to my user ID.
 ## Delete Posts
-* As a logged-in user, I want to be able to delete the posts I wrote by clicking a Delete button associated with the post the `/users/:id/posts` that corresponds to my user ID.
-* As a logged-in user, I want to be able to delete the posts I wrote by clicking an Edit button on the `/posts/:id` page
+* As a logged-in user, I want to be able to delete photos I uploaded by clicking a Delete button associated with the post the `/photos/:userId` that corresponds to my user ID.
 
 # Comments
 ## Create Comment
-* As a logged-in user, I want to be able to comment on a post (including posts by me) by clicking on either the comment button on the main page, or on the comment button on the the `/posts/:id` page
+* As a logged-in user, I want to be able to comment on a photo (including my own) on a `/photos/:photoId` page
 ## View Comments
-* I want to be able to see all of the comments for a post when I'm on the `/posts/:id` page
+* I want to be able to see all of the comments for a photo when I'm on a `/photos/:photoId` page
 ## Update Comment
-* As a logged-in user, I want to be able to edit a comment on the `/posts/:id` page for comments that I wrote
+* As a logged-in user, I want to be able to edit a comment on a `/photos/:photoId` page for comments that I wrote
 ## Delete Comment
-* As a logged-in user, I want to be able to delete a comment on the `/posts/:id` page for comments that I wrote
+* As a logged-in user, I want to be able to delete a comment on a `/photos/:photoId` page for comments that I wrote
 
 # Favorites
 ## Favorite a Post
