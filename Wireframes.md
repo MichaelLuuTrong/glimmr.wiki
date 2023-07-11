@@ -1,5 +1,5 @@
 # Landing Page for Non-Logged In Users
-Images are large, you may need to zoom in to see some annotations
+Images are large, you may need to zoom in to see some annotations.
 
 ![flickr mainpage when logged out - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/909f6120-c4f8-4862-b6ab-8a9a02005cd3)
 
