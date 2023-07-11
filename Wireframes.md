@@ -35,7 +35,8 @@
 ![user page photostream](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/6028a2dd-38a1-4604-9f5b-b7423c4a21d7)
 
 # User Page - Albums
-![user page albums](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/45170d5e-a815-43fb-9819-8c7f1d6c25cf)
+![user page album](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/092ea9e5-3d97-4a8e-a9e4-1c9a2376f12f)
+
 ![user page album - mine](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/d41b5244-3124-4e17-85d4-ce19163db15f)
 
 # Album Page
