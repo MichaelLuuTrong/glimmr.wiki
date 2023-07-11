@@ -6,10 +6,10 @@
 
 # Individual Photo Page
 
-# User Page
+# User Page - Photostream (Default)
 
-## Photostream (Default)
+# User Page - About
 
-## Albums
+# User Page - Albums
 
-## Favorites
+# User Page - Favorites
