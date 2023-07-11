@@ -13,6 +13,7 @@
 | hashed_password | varchar | not null, unique |
 | first_name | varchar | not null |
 | last_name | varchar | not null |
+| bio | varchar ||
 | profile_photo | image | not null  |
 | cover_photo | image | not null |
 
