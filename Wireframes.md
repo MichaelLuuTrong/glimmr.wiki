@@ -41,3 +41,4 @@
 # Album Page
 
 # User Page - Favorites
+![user page favorites](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/08b50173-f283-47b3-9f9c-cc46ed351b2a)
