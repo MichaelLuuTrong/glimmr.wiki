@@ -14,8 +14,8 @@
 | first_name | varchar | not null |
 | last_name | varchar | not null |
 | bio | varchar ||
-| profile_photo | image | not null  |
-| cover_photo | image | not null |
+| profile_photo | varchar | not null  |
+| cover_photo | varchar | not null |
 
 ## `photos`
 | column name | data type | details                   |
