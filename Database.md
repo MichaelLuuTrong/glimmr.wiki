@@ -22,7 +22,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | user_id   | integer   | not null, foreign key    |
-| image   | image    | not null       |
+| photo   | varchar    | not null       |
 | title   | varchar   | not null |
 | description | varchar | not null |
 | taken_at | timestamp | not null |
