@@ -17,7 +17,7 @@
 `/photos/:photoId`
 
 ## User Page - Photostream
-`/photos/:userId`
+`/photos/:userId/photostream`
 
 ## User Page - About
 `/people:/userId`
