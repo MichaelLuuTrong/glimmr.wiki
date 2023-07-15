@@ -16,6 +16,9 @@
 ## Photo Page
 `/photos/:photoId`
 
+## Album Page
+`/photos/:userId/albums/:albumsId`
+
 ## User Page - Photostream
 `/photos/:userId/photostream`
 
@@ -24,9 +27,6 @@
 
 ## User Page - Albums
 `/photos/:userId/albums`
-
-## Album Page
-`/photos/:userId/albums/:albumsId`
 
 ## User Page - Favorites
 `/photos/:userId/favorites`
