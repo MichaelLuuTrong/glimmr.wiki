@@ -19,11 +19,11 @@
 ## Album Page
 `/photos/:userId/albums/:albumsId`
 
-## User Page - Photostream
-`/photos/:userId/photostream`
-
 ## User Page - About
 `/people:/userId`
+
+## User Page - Photostream
+`/photos/:userId/photostream`
 
 ## User Page - Albums
 `/photos/:userId/albums`
