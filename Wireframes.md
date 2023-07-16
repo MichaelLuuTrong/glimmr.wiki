@@ -3,9 +3,6 @@ Images are large, you may need to zoom in to see some annotations.
 
 ![flickr mainpage when logged out - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/909f6120-c4f8-4862-b6ab-8a9a02005cd3)
 
-# Landing Page for Logged In Users
-![flickr mainpage when logged in - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/4048ada4-78e2-49a8-928a-517bcc94e390)
-
 # Sign-Up Page
 ![flickr signup - marked up](https://github.com/MichaelLuuTrong/glimmr/assets/117414348/69a7eb21-f8fe-4dc2-930b-51865547d531)
 
